@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rádio ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400&family=Special+Elite&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="radio.css">
+</head>
+<body>
+
+  <!-- ambient glow bg -->
+  <div class="ambient"></div>
+
+  <div class="scene">
+
+    <!-- STATUS BAR -->
+    <div class="status-bar">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-text" id="statusText">procurando sinal...</span>
+    </div>
+
+    <!-- RADIO BODY -->
+    <div class="radio-body">
+
+      <!-- brand plate -->
+      <div class="brand-plate">
+        <span class="brand-name">Amor FM</span>
+        <span class="brand-model">modelo 1947 ✦</span>
+      </div>
+
+      <!-- SPEAKER GRILLE -->
+      <div class="speaker-grille">
+        <div class="grille-lines">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <!-- PHOTO FRAME inside speaker -->
+        <div class="photo-frame" id="photoFrame">
+          <div class="photo-overlay-dark" id="photoOverlay"></div>
+          <img id="photoImg" src="" alt="" />
+          <div class="photo-caption" id="photoCaption">
+            <p class="cap-main" id="capMain"></p>
+            <p class="cap-sub" id="capSub"></p>
+          </div>
+          <div class="static-overlay" id="staticOverlay"></div>
+          <div class="no-signal" id="noSignal">
+            <span>~ ~ ~</span>
+            <p>sintonie uma frequência</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIAL SECTION -->
+      <div class="dial-section">
+
+        <!-- frequency display -->
+        <div class="freq-display">
+          <div class="freq-screen">
+            <span class="freq-label">FM</span>
+            <span class="freq-value" id="freqValue">88.0</span>
+            <span class="freq-unit">MHz</span>
+          </div>
+          <div class="signal-bars" id="signalBars">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <!-- DIAL KNOB -->
+        <div class="dial-wrapper">
+          <div class="dial-track">
+            <div class="dial-scale">
+              <span>88</span><span>92</span><span>96</span>
+              <span>100</span><span>104</span><span>108</span>
+            </div>
+            <input type="range" id="dialInput" min="880" max="1080" value="880" step="1">
+            <div class="dial-needle" id="dialNeedle"></div>
+          </div>
+          <div class="dial-knob-wrap">
+            <div class="dial-knob" id="dialKnob">
+              <div class="knob-marker"></div>
+              <div class="knob-shine"></div>
+            </div>
+            <span class="knob-label">SINTONIA</span>
+          </div>
+        </div>
+
+        <!-- CONTROLS ROW -->
+        <div class="controls-row">
+          <div class="control-group">
+            <div class="round-knob vol-knob" id="volKnob">
+              <div class="knob-marker"></div>
+            </div>
+            <span class="knob-label">VOLUME</span>
+          </div>
+
+          <div class="control-group">
+            <button class="talk-btn" id="talkBtn">
+              <svg viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm-1-9c0-.55.45-1 1-1s1 .45 1 1v6c0 .55-.45 1-1 1s-1-.45-1-1V6zm6 6c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-2.08c3.39-.49 6-3.39 6-6.92h-2z"/></svg>
+              <span>FALAR</span>
+            </button>
+          </div>
+
+          <div class="control-group">
+            <div class="round-knob tone-knob" id="toneKnob">
+              <div class="knob-marker"></div>
+            </div>
+            <span class="knob-label">TOM</span>
+          </div>
+        </div>
+
+      </div><!-- /dial-section -->
+
+      <!-- BOTTOM STRIP -->
+      <div class="bottom-strip">
+        <div class="vent-holes">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="chat-area" id="chatArea">
+          <p class="chat-hint" id="chatHint">conecte-se para receber mensagens ♡</p>
+        </div>
+        <div class="vent-holes">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+    </div><!-- /radio-body -->
+
+    <!-- FEET -->
+    <div class="radio-feet">
+      <div class="foot"></div>
+      <div class="foot"></div>
+      <div class="foot"></div>
+      <div class="foot"></div>
+    </div>
+
+  </div><!-- /scene -->
+
+  <!-- FLASH -->
+  <div class="flash" id="flash"></div>
+
+  <script src="photos.js"></script>
+  <script src="radio.js"></script>
+</body>
+</html>
